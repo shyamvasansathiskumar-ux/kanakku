@@ -26,7 +26,7 @@ Python 3.10+, standard library only.
 
 A plain diff would have reported 143 "revisions" in the week-to-week check alone; all of them are rounding. With the rounding bound, Kanakku reports none, and in 400 trials per size finds 97% of injected restatements of 2 units (₹20 crore) and 100% from 3 units up, with no false flags.
 
-For GDP, five releases from Aug 2025 to Sep 2026 show a base-year change (2011-12 → 2022-23) and four revisions, including Q1 2025-26 growth going from 7.8% to 6.9%.
+For GDP, six releases from Aug 2025 to Nov 2026 show a base-year change (2011-12 → 2022-23) and five revisions, including Q1 2025-26 growth going from 7.8% to 6.9%, and Q2 2025-26 going 8.2% → 8.4% → 8.1%; the last move happened inside the new base, in the release of 30 Nov 2026.
 
 Every number above is reproduced by one command (below).
 
@@ -71,7 +71,7 @@ The scheduled collector is switched off until RBI responds to a request for perm
 - The archive proves what Kanakku *saw* and when. It cannot prove what the publisher served to anyone else.
 - Without a published head, an archive keeper could rewrite the whole file. Publish the head somewhere you do not control (here: the git history and the heads file).
 - The rounding bound assumes each figure is rounded to the nearest unit, as the RBI footnote states. A publisher that truncates would need a different bound.
-- Five GDP releases are a case study, not a dataset.
+- Six GDP releases are a case study, not a dataset.
 
 ## Security
 

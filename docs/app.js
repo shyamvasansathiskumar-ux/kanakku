@@ -263,7 +263,7 @@
         ...periods.map((p) => el("td", { class: v.values[p] ? "v" : "", text: v.values[p] ? v.values[p].value : "" })));
     });
     $("gdpTable").replaceChildren(el("thead", {}, head), el("tbody", {}, ...body));
-    $("gdpNote").textContent = "Real GDP growth, % year on year, as stated at each release. Blank: not recorded, not withdrawn. The line marks the move to the 2022–23 base. The Q2 restatement of Feb 2026 and the June 2026 vintage are from news reports of the official releases.";
+    $("gdpNote").textContent = "Real GDP growth, % year on year, as stated at each release. Blank: not recorded, not withdrawn. The line marks the move to the 2022–23 base. The Q2 restatement of Feb 2026 is from a news report of the official release; every other column is from MoSPI or PIB.";
   }
 
   function fail(msg) {
