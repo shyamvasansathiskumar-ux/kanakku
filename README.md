@@ -1,5 +1,7 @@
 # Kanakku
 
+[![tests](https://github.com/shyamvasansathiskumar-ux/kanakku/actions/workflows/tests.yml/badge.svg)](https://github.com/shyamvasansathiskumar-ux/kanakku/actions/workflows/tests.yml)
+
 **கணக்கு** (*kaṇakku*) — Tamil for *account*, *reckoning*.
 
 When a government dashboard updates a number, the old number usually disappears. Kanakku keeps every version of a published figure in an archive that cannot be quietly edited, and says exactly what changed between versions: a new row, a revised value, a withdrawn row, a change of base year, or nothing but rounding.
